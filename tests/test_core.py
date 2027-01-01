@@ -32,7 +32,7 @@ def test_invalid_lattice_cost_is_rejected() -> None:
     try:
         lattice.allow(0, now=0)
     except ValueError as error:
-        assert str(error) == "cost must be positive"
+        assert str(error) == "cost must be positive and finite"
     else:
         raise AssertionError("expected ValueError")
 
